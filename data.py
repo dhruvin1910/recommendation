@@ -1,0 +1,19 @@
+def get_players():
+    return [
+        {
+            "player_id": 1,
+            "name": "Rahul",
+            "latitude": 23.0225,
+            "longitude": 72.5714,
+            "available_from": "18:00",
+            "available_to": "22:00"
+        },
+        {
+            "player_id": 2,
+            "name": "Aman",
+            "latitude": 23.0400,
+            "longitude": 72.5900,
+            "available_from": "17:00",
+            "available_to": "20:00"
+        }
+    ]
